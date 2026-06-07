@@ -40,16 +40,14 @@ Here are the technologies, programming languages, and core areas I work with:
 ---
 
 ### 📁 Featured Academic & Core Projects
-*(Coming Soon! Currently mapping architectural foundations for complex full-stack web platforms and database optimization projects).*
+*(Coming Soon! Currently mapping architectural foundations for complex full-stack web platforms and database optimization projects).STAY TUNED!!*
 
-*   **[Project 1: Advanced OOP Implementation]** - A production-ready architecture showcasing solid principles in C++.
-*   **[Project 2: Secure Web System]** - A dynamic web app leveraging PHP, JavaScript, and MySQL with integrated basic security headers.
 
 ---
 
 ### 📫 Let's Connect!
-- 💼 **LinkedIn:** [Your LinkedIn Profile Link Here]
-- 📧 **Email:** [Your Email Address Here]
+- 💼 **LinkedIn:** linkedin.com/in/hareem-tanveer-2619a33b4
+- 📧 **Email:** tanveerhareem60@gmail.com
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=100&section=footer" width="100%"/>

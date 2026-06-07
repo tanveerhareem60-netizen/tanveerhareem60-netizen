@@ -1,4 +1,4 @@
-# 👋 As-Salamu Alaykum, I'm Hareem!
+# 👋 Aslam_u_Aliqum, I'm Hareem!
 
 ### 🚀 Aspiring IT Professional & Full-Stack Developer
 I am a passionate Information Technology student at **Government College University, Faisalabad**. I specialize in core computing concepts, software development, and building data-driven applications. I thrive on problem-solving, competitive programming, and continuous learning.
